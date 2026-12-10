@@ -11,7 +11,6 @@ public:
         for (int i = 0; i < m; i++) {
             int idx = mpp[operations[i][0]];
             nums[idx] = operations[i][1];
-            mpp.erase(operations[i][0]);
             mpp[operations[i][1]] = idx;
         }
 
