@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0007-reverse-integer](https://github.com/ChandaVarshith/1Problem-A-Day/tree/master/0007-reverse-integer) |
+| [0319-bulb-switcher](https://github.com/ChandaVarshith/1Problem-A-Day/tree/master/0319-bulb-switcher) |
 | [0836-rectangle-overlap](https://github.com/ChandaVarshith/1Problem-A-Day/tree/master/0836-rectangle-overlap) |
 | [1360-number-of-days-between-two-dates](https://github.com/ChandaVarshith/1Problem-A-Day/tree/master/1360-number-of-days-between-two-dates) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/ChandaVarshith/1Problem-A-Day/tree/master/1401-circle-and-rectangle-overlapping) |
@@ -384,4 +385,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/ChandaVarshith/1Problem-A-Day/tree/master/2104-sum-of-subarray-ranges) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/ChandaVarshith/1Problem-A-Day/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
