@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0007-reverse-integer](https://github.com/ChandaVarshith/1Problem-A-Day/tree/master/0007-reverse-integer) |
 | [0319-bulb-switcher](https://github.com/ChandaVarshith/1Problem-A-Day/tree/master/0319-bulb-switcher) |
+| [0672-bulb-switcher-ii](https://github.com/ChandaVarshith/1Problem-A-Day/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/ChandaVarshith/1Problem-A-Day/tree/master/0836-rectangle-overlap) |
 | [1360-number-of-days-between-two-dates](https://github.com/ChandaVarshith/1Problem-A-Day/tree/master/1360-number-of-days-between-two-dates) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/ChandaVarshith/1Problem-A-Day/tree/master/1401-circle-and-rectangle-overlapping) |
@@ -141,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0100-same-tree](https://github.com/ChandaVarshith/1Problem-A-Day/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/ChandaVarshith/1Problem-A-Day/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/ChandaVarshith/1Problem-A-Day/tree/master/0144-binary-tree-preorder-traversal) |
+| [0672-bulb-switcher-ii](https://github.com/ChandaVarshith/1Problem-A-Day/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/ChandaVarshith/1Problem-A-Day/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/ChandaVarshith/1Problem-A-Day/tree/master/1254-number-of-closed-islands) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/ChandaVarshith/1Problem-A-Day/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
@@ -309,6 +311,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0102-binary-tree-level-order-traversal](https://github.com/ChandaVarshith/1Problem-A-Day/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/ChandaVarshith/1Problem-A-Day/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0301-remove-invalid-parentheses](https://github.com/ChandaVarshith/1Problem-A-Day/tree/master/0301-remove-invalid-parentheses) |
+| [0672-bulb-switcher-ii](https://github.com/ChandaVarshith/1Problem-A-Day/tree/master/0672-bulb-switcher-ii) |
 | [1096-brace-expansion-ii](https://github.com/ChandaVarshith/1Problem-A-Day/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/ChandaVarshith/1Problem-A-Day/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/ChandaVarshith/1Problem-A-Day/tree/master/1254-number-of-closed-islands) |
@@ -328,6 +331,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/ChandaVarshith/1Problem-A-Day/tree/master/0672-bulb-switcher-ii) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/ChandaVarshith/1Problem-A-Day/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/ChandaVarshith/1Problem-A-Day/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/ChandaVarshith/1Problem-A-Day/tree/master/3841-palindromic-path-queries-in-a-tree) |
