@@ -296,6 +296,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/ChandaVarshith/1Problem-A-Day/tree/master/0022-generate-parentheses) |
+| [0077-combinations](https://github.com/ChandaVarshith/1Problem-A-Day/tree/master/0077-combinations) |
 | [0301-remove-invalid-parentheses](https://github.com/ChandaVarshith/1Problem-A-Day/tree/master/0301-remove-invalid-parentheses) |
 | [1096-brace-expansion-ii](https://github.com/ChandaVarshith/1Problem-A-Day/tree/master/1096-brace-expansion-ii) |
 ## Stack
